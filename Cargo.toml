@@ -1,0 +1,8 @@
+[package]
+name = "parse-m3u"
+version = "0.1.0"
+edition = "2024"
+description = "An M3U playlist parser."
+
+[dependencies]
+clap = { version = "4.6.6", features = ["derive"] }
